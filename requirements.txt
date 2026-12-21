@@ -1,1 +1,4 @@
-F261221023
+flask
+requests
+pyproj
+gunicorn
